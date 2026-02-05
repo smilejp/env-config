@@ -1,0 +1,108 @@
+# ============================================
+# Ghostty Configuration
+# ============================================
+
+# --------------------------------------------
+# 폰트 설정
+# --------------------------------------------
+# 사용 가능한 폰트 확인: ghostty +list-fonts
+# 폰트 체인: 첫 번째 폰트에서 글리프 없으면 다음으로 fallback
+font-family = "D2Coding"
+font-family = "Hack Nerd Font Mono"
+font-size = 12
+
+# 폰트 굵기 (기본값: 400, 볼드: 700)
+# font-style = normal
+# font-style-bold = bold
+# font-style-italic = italic
+# font-style-bold-italic = bold italic
+
+# 폰트 기능 (리거처 등)
+# font-feature = calt
+# font-feature = liga
+
+# --------------------------------------------
+# 테마 및 색상
+# --------------------------------------------
+# 내장 테마 목록: ghostty +list-themes
+theme = Dracula+
+
+# 커스텀 색상 (테마 대신 직접 지정 시)
+# background = 1e1e2e
+# foreground = cdd6f4
+# cursor-color = f5e0dc
+
+# 배경 투명도 (0.0 ~ 1.0)
+# background-opacity = 0.95
+
+# --------------------------------------------
+# 창 설정
+# --------------------------------------------
+# 창 장식 (true, false, auto)
+window-decoration = true
+
+# 창 패딩 (픽셀)
+window-padding-x = 10
+window-padding-y = 10
+
+# 창 크기 (컬럼 x 행)
+# window-width = 120
+# window-height = 36
+
+# macOS 전용: 타이틀바 스타일
+macos-titlebar-style = tabs
+
+# 창 테마 (dark, light, auto, ghostty)
+window-theme = dark
+
+# --------------------------------------------
+# 커서 설정
+# --------------------------------------------
+# 커서 스타일: block, bar, underline
+cursor-style = block
+
+# 커서 깜빡임
+cursor-style-blink = true
+
+# --------------------------------------------
+# 쉘 및 동작
+# --------------------------------------------
+# 기본 쉘 (비워두면 시스템 기본값 사용)
+# command = /bin/zsh
+shell-integration = zsh
+
+# 클립보드
+clipboard-read = allow
+clipboard-write = allow
+copy-on-select = clipboard
+
+# 마우스
+mouse-hide-while-typing = true
+
+# URL 클릭으로 열기
+link-url = true
+
+# --------------------------------------------
+# 키 바인딩
+# --------------------------------------------
+# 형식: keybind = 키조합=액션
+# 예시:
+# keybind = cmd+t=new_tab
+# keybind = cmd+shift+t=new_window
+# keybind = cmd+w=close_surface
+# keybind = cmd+d=new_split:right
+# keybind = cmd+shift+d=new_split:down
+
+# Claude Code: Shift+Enter를 줄바꿈으로 인식하도록 실제 개행 문자 전송
+keybind = shift+enter=text:\n
+
+# --------------------------------------------
+# 고급 설정
+# --------------------------------------------
+# 스크롤백 버퍼 크기 (줄 수)
+scrollback-limit = 10000
+
+# 벨 소리 (Ghostty는 별도 벨 설정 없음)
+
+# GPU 가속
+# gtk-single-instance = true
